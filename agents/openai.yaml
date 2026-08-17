@@ -1,0 +1,4 @@
+interface:
+  display_name: "审计问题上报把关"
+  short_description: "依据证据链、审计依据和问题性质，判断台账问题能否写入审计报告"
+  default_prompt: "使用 $audit-report-check 判断这个审计问题能否上报告，并逐条说明依据。"
